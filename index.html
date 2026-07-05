@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>White Lotus: Food Vibe Folks - Fine Dining Restaurant in Pune</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-lotus"></i>
+                <span>White Lotus</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#reservation" class="nav-link btn-reserve">Reserve</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>White Lotus</h1>
+            <p>Food • Vibe • Folks</p>
+            <p class="tagline">Experience Fine Dining Excellence in Pune</p>
+            <div class="hero-buttons">
+                <a href="#reservation" class="btn btn-primary">Reserve a Table</a>
+                <a href="#menu" class="btn btn-secondary">Explore Menu</a>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Welcome to White Lotus</h2>
+                    <p>At White Lotus, we believe dining is an experience, not just a meal. Located in the heart of Parvati Paytha, Pune, our restaurant combines exquisite cuisine with an inviting ambiance.</p>
+                    <div class="highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-utensils"></i>
+                            <h4>Diverse Cuisine</h4>
+                            <p>Indian, Continental, Thai & more</p>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-users"></i>
+                            <h4>Perfect Ambiance</h4>
+                            <p>Rooftop seating with city views</p>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-star"></i>
+                            <h4>Award Winning</h4>
+                            <p>4.6★ Rating with 1,400+ reviews</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">Restaurant Experience</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2>Our Menu</h2>
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="appetizers">Appetizers</button>
+                <button class="filter-btn" data-filter="main">Main Course</button>
+                <button class="filter-btn" data-filter="desserts">Desserts</button>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-item" data-category="appetizers">
+                    <div class="item-image">🍗</div>
+                    <h4>Paneer Lollipop</h4>
+                    <p>Crispy paneer skewers with spiced coating</p>
+                    <span class="price">₹280</span>
+                </div>
+                <div class="menu-item" data-category="appetizers">
+                    <div class="item-image">🍤</div>
+                    <h4>Dynamite Prawns</h4>
+                    <p>Butter garlic prawns with aromatic spices</p>
+                    <span class="price">₹450</span>
+                </div>
+                <div class="menu-item" data-category="appetizers">
+                    <div class="item-image">🍟</div>
+                    <h4>Loaded Fries</h4>
+                    <p>Crispy fries with cheese and bacon bits</p>
+                    <span class="price">₹220</span>
+                </div>
+                <div class="menu-item" data-category="main">
+                    <div class="item-image">🍛</div>
+                    <h4>Butter Chicken</h4>
+                    <p>Tender chicken in creamy tomato sauce</p>
+                    <span class="price">₹380</span>
+                </div>
+                <div class="menu-item" data-category="main">
+                    <div class="item-image">🍗</div>
+                    <h4>Chicken Tandoori</h4>
+                    <p>Clay oven roasted with traditional spices</p>
+                    <span class="price">₹320</span>
+                </div>
+                <div class="menu-item" data-category="main">
+                    <div class="item-image">🍚</div>
+                    <h4>Veg Biryani</h4>
+                    <p>Fragrant rice with seasonal vegetables</p>
+                    <span class="price">₹280</span>
+                </div>
+                <div class="menu-item" data-category="main">
+                    <div class="item-image">🥩</div>
+                    <h4>Bulgogi</h4>
+                    <p>Korean-style marinated beef with veggies</p>
+                    <span class="price">₹420</span>
+                </div>
+                <div class="menu-item" data-category="desserts">
+                    <div class="item-image">🍰</div>
+                    <h4>Red Velvet Cheesecake</h4>
+                    <p>Velvety rich cheesecake with cream cheese frosting</p>
+                    <span class="price">₹180</span>
+                </div>
+                <div class="menu-item" data-category="desserts">
+                    <div class="item-image">🍫</div>
+                    <h4>Sizzling Brownie</h4>
+                    <p>Warm chocolate brownie with ice cream</p>
+                    <span class="price">₹150</span>
+                </div>
+                <div class="menu-item" data-category="desserts">
+                    <div class="item-image">🍮</div>
+                    <h4>Floating Pana Cotta</h4>
+                    <p>Italian vanilla panna cotta with berry coulis</p>
+                    <span class="price">₹190</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Food Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-image">🍛</div>
+                    <p>Signature Dishes</p>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">🍝</div>
+                    <p>Continental</p>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">🥘</div>
+                    <p>Indian Specialties</p>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">🍱</div>
+                    <p>Thai Delights</p>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">🍤</div>
+                    <p>Seafood</p>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">🍰</div>
+                    <p>Desserts</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2>Guest Reviews</h2>
+            <div class="rating-summary">
+                <div class="rating-score">4.6</div>
+                <div class="rating-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <p>Based on 1,431 reviews</p>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="review-date">10 months ago</span>
+                    </div>
+                    <p class="review-text">Great service, very high quality and delicious food. Great place for both veg and non veg enjoyers. The ambiance is cozy and the staff is polite.</p>
+                    <p class="review-author">- Vaishali Shelake</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="review-date">3 months ago</span>
+                    </div>
+                    <p class="review-text">New favorite place! Every item was super tasty. Serving quantity was good. Very reasonably priced. I will definitely recommend it to everyone!</p>
+                    <p class="review-author">- h0r1z0n 0n3</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="review-date">5 months ago</span>
+                    </div>
+                    <p class="review-text">Food quality, service, polite staff, ambience - everything is on mark. The rooftop seating offers beautiful views and the atmosphere is perfect for special occasions.</p>
+                    <p class="review-author">- Anuja Badgujar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="reservation">
+        <div class="container">
+            <h2>Make a Reservation</h2>
+            <form class="reservation-form" id="reservationForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date">Date</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Time</label>
+                        <input type="time" id="time" name="time" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="guests">Number of Guests</label>
+                    <select id="guests" name="guests" required>
+                        <option value="">Select guests</option>
+                        <option value="1">1 Guest</option>
+                        <option value="2">2 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="6">6 Guests</option>
+                        <option value="8">8+ Guests</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Special Requests</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-submit">Confirm Reservation</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h4>Location</h4>
+                    <p>202, 203, Saras Baug Rd<br>
+                    Near Vyankatesh Apt<br>
+                    Parvati Paytha, Pune - 411009</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <h4>Phone</h4>
+                    <p><a href="tel:+919513575757">+91 95135 75757</a></p>
+                    <p>Reservations required</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <h4>Hours</h4>
+                    <p>Opens at 12:00 PM<br>
+                    Mon - Sun<br>
+                    All you can eat available</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-utensils"></i>
+                    <h4>Features</h4>
+                    <p>Rooftop Seating<br>
+                    Ample Parking<br>
+                    Happy Hour Available</p>
+                </div>
+            </div>
+            <div class="social-links">
+                <a href="https://instagram.com/whitelotus.pune" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 White Lotus: Food Vibe Folks. All rights reserved.</p>
+            <p>Experience fine dining excellence in Pune</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
